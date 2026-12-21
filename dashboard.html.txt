@@ -1,0 +1,442 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="VOLTNOVA transformer predictive maintenance dashboard.">
+
+<title>VOLTNOVA | Transformer Dashboard</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="dashboard-page">
+
+<!-- HEADER -->
+<header class="header">
+<nav class="navbar container">
+
+<a href="index.html" class="logo">
+<span class="logo-icon">⚡</span>
+VOLT<span>NOVA</span>
+</a>
+
+<button class="menu-toggle" id="menuToggle"
+aria-label="Toggle navigation" aria-expanded="false">
+☰
+</button>
+
+<ul class="nav-links" id="navLinks">
+<li><a href="index.html">Home</a></li>
+<li><a href="index.html#about">About</a></li>
+<li><a href="index.html#features">Features</a></li>
+<li><a href="dashboard.html" class="nav-button">Dashboard</a></li>
+</ul>
+
+</nav>
+</header>
+
+
+<main class="dashboard-main">
+
+<!-- DASHBOARD TITLE -->
+<section class="dashboard-heading container">
+
+<div>
+<span class="section-label">VOLTNOVA INTELLIGENCE CENTER</span>
+
+<h1>Transformer <span>Dashboard</span></h1>
+
+<p>
+Monitor transformer health, analyze predicted risk
+and prioritize maintenance activities.
+</p>
+</div>
+
+<div class="dashboard-date">
+<span>DEMO ENVIRONMENT</span>
+<strong id="dashboardDate">Loading date...</strong>
+</div>
+
+</section>
+
+
+<!-- DEMO WARNING -->
+<section class="container">
+<div class="demo-notice">
+<strong>Demo data:</strong>
+The values displayed on this dashboard are illustrative sample
+data. They are not official Odisha transformer records or
+validated AI predictions.
+</div>
+</section>
+
+
+<!-- SUMMARY CARDS -->
+<section class="container dashboard-stats">
+
+<article class="stat-card">
+<div class="stat-top">
+<span>Total Transformers</span>
+<span class="stat-icon">⚡</span>
+</div>
+
+<h2 id="totalTransformers">120</h2>
+<p>Sample transformer records</p>
+</article>
+
+
+<article class="stat-card high-card">
+<div class="stat-top">
+<span>High Risk</span>
+<span class="stat-icon">🔴</span>
+</div>
+
+<h2 id="highRiskCount">18</h2>
+<p>Require priority review</p>
+</article>
+
+
+<article class="stat-card medium-card">
+<div class="stat-top">
+<span>Medium Risk</span>
+<span class="stat-icon">🟠</span>
+</div>
+
+<h2 id="mediumRiskCount">32</h2>
+<p>Require monitoring</p>
+</article>
+
+
+<article class="stat-card low-card">
+<div class="stat-top">
+<span>Low Risk</span>
+<span class="stat-icon">🟢</span>
+</div>
+
+<h2 id="lowRiskCount">70</h2>
+<p>Routine monitoring</p>
+</article>
+
+</section>
+
+
+<!-- MAIN DASHBOARD CONTENT -->
+<section class="container dashboard-content">
+
+<!-- TRANSFORMER TABLE -->
+<div class="dashboard-panel transformer-panel">
+
+<div class="panel-heading">
+
+<div>
+<span class="section-label">RISK MANAGEMENT</span>
+<h2>Transformer Risk Ranking</h2>
+<p>Prioritized list of sample transformers</p>
+</div>
+
+<button class="btn btn-secondary" id="refreshButton">
+↻ Refresh
+</button>
+
+</div>
+
+
+<!-- SEARCH AND FILTER -->
+<div class="table-controls">
+
+<input
+type="search"
+id="searchInput"
+placeholder="Search transformer ID or location..."
+aria-label="Search transformers"
+>
+
+<select id="riskFilter" aria-label="Filter by risk">
+<option value="all">All Risk Levels</option>
+<option value="High">High Risk</option>
+<option value="Medium">Medium Risk</option>
+<option value="Low">Low Risk</option>
+</select>
+
+</div>
+
+
+<!-- TABLE -->
+<div class="table-wrapper">
+
+<table class="transformer-table">
+
+<thead>
+<tr>
+<th>Rank</th>
+<th>Transformer ID</th>
+<th>Location</th>
+<th>Risk Score</th>
+<th>Risk Level</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody id="transformerTableBody">
+
+<!-- Rows are populated using dashboard.js -->
+
+</tbody>
+
+</table>
+
+</div>
+
+<p class="table-footer" id="tableResultCount">
+Showing sample transformer records
+</p>
+
+</div>
+
+
+<!-- RISK EXPLANATION -->
+<div class="dashboard-panel explanation-panel">
+
+<div class="panel-heading">
+<div>
+<span class="section-label">EXPLAINABLE AI</span>
+<h2>Risk Analysis</h2>
+</div>
+</div>
+
+<div id="riskExplanation">
+
+<div class="empty-state">
+<div class="empty-icon">🔍</div>
+<h3>Select a Transformer</h3>
+<p>
+Select a transformer from the ranking table
+to view its sample risk factors and
+suggested inspection checks.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- MAINTENANCE RECOMMENDATIONS -->
+<section class="container maintenance-section">
+
+<div class="section-heading">
+<span class="section-label">FIELD SUPPORT</span>
+<h2>Maintenance Recommendations</h2>
+<p>
+Example inspection guidance based on common
+transformer maintenance considerations.
+</p>
+</div>
+
+
+<div class="recommendation-grid">
+
+<article class="recommendation-card">
+<div class="recommendation-icon">🔴</div>
+
+<h3>High-Risk Transformers</h3>
+
+<p>
+Prioritize field assessment and review
+recent fault and maintenance records.
+</p>
+
+<ul>
+<li>Review recent fault history</li>
+<li>Inspect for oil leakage</li>
+<li>Check unusual heating or noise</li>
+<li>Review loading information</li>
+</ul>
+</article>
+
+
+<article class="recommendation-card">
+<div class="recommendation-icon">🟠</div>
+
+<h3>Medium-Risk Transformers</h3>
+
+<p>
+Schedule periodic inspections and
+closely monitor changing conditions.
+</p>
+
+<ul>
+<li>Review previous inspection records</li>
+<li>Monitor load variations</li>
+<li>Check visible external condition</li>
+<li>Track recurring maintenance issues</li>
+</ul>
+</article>
+
+
+<article class="recommendation-card">
+<div class="recommendation-icon">🟢</div>
+
+<h3>Low-Risk Transformers</h3>
+
+<p>
+Continue routine maintenance and
+maintain accurate equipment records.
+</p>
+
+<ul>
+<li>Follow scheduled maintenance</li>
+<li>Maintain service records</li>
+<li>Monitor operating conditions</li>
+<li>Update inspection information</li>
+</ul>
+</article>
+
+</div>
+
+</section>
+
+
+<!-- CSV UPLOAD -->
+<section class="container upload-section">
+
+<div class="dashboard-panel upload-panel">
+
+<div>
+<span class="section-label">DATA MANAGEMENT</span>
+<h2>Upload Transformer Data</h2>
+
+<p>
+Select a CSV file containing transformer records.
+The dashboard can validate its basic structure.
+</p>
+</div>
+
+<div class="upload-controls">
+
+<label for="csvFile" class="btn btn-secondary">
+📂 Choose CSV File
+</label>
+
+<input
+type="file"
+id="csvFile"
+accept=".csv,text/csv"
+>
+
+<button class="btn btn-primary" id="uploadButton">
+Validate CSV
+</button>
+
+</div>
+
+<p id="uploadStatus" class="upload-status" aria-live="polite">
+No file selected.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- PROJECT NOTE -->
+<section class="container project-note">
+
+<h3>About VOLTNOVA Prediction</h3>
+
+<p>
+VOLTNOVA is designed to estimate transformer breakdown
+risk over a 90-day horizon, rank transformers by risk
+and potential consumer impact, and explain important
+risk drivers. Actual prediction performance depends on
+validated historical data and a trained model.
+</p>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+<div class="container footer-content">
+
+<div>
+<a href="index.html" class="logo footer-logo">
+<span class="logo-icon">⚡</span>
+VOLT<span>NOVA</span>
+</a>
+
+<p>
+Predictive intelligence for reliable
+power distribution.
+</p>
+</div>
+
+<div class="footer-links">
+<a href="index.html">Home</a>
+<a href="index.html#about">About</a>
+<a href="index.html#features">Features</a>
+</div>
+
+</div>
+
+<div class="container footer-bottom">
+<p>© <span id="currentYear">2026</span> VOLTNOVA Project.</p>
+<p>Smarter Energy Infrastructure ⚡</p>
+</div>
+
+</footer>
+
+
+<!-- JAVASCRIPT FILES -->
+<script src="js/script.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="js/prediction.js"></script>
+
+<script>
+// Display current date
+const dateElement = document.getElementById("dashboardDate");
+
+dateElement.textContent = new Date().toLocaleDateString(
+"en-IN",
+{
+day: "2-digit",
+month: "short",
+year: "numeric"
+}
+);
+
+// Update footer year
+document.getElementById("currentYear").textContent =
+new Date().getFullYear();
+
+// Mobile navigation
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function () {
+const isOpen = navLinks.classList.toggle("active");
+menuToggle.setAttribute("aria-expanded", isOpen);
+});
+
+navLinks.querySelectorAll("a").forEach(function (link) {
+link.addEventListener("click", function () {
+navLinks.classList.remove("active");
+menuToggle.setAttribute("aria-expanded", "false");
+});
+});
+</script>
+
+</body>
+</html>
