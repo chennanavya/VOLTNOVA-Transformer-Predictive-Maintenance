@@ -1,0 +1,412 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="VOLTNOVA - AI-powered predictive maintenance of electrical distribution transformers.">
+<title>VOLTNOVA | Smart Transformer Intelligence</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header class="header">
+<nav class="navbar container">
+<a href="index.html" class="logo">
+<span class="logo-icon">⚡</span>
+VOLT<span>NOVA</span>
+</a>
+
+<button class="menu-toggle" id="menuToggle"
+aria-label="Toggle navigation" aria-expanded="false">
+☰
+</button>
+
+<ul class="nav-links" id="navLinks">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#features">Features</a></li>
+<li><a href="#workflow">How It Works</a></li>
+<li><a href="dashboard.html" class="nav-button">Dashboard ↗</a></li>
+</ul>
+</nav>
+</header>
+
+
+<main>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+<div class="container hero-content">
+
+<div class="hero-text">
+<div class="status-label">
+<span class="status-dot"></span>
+AI-POWERED TRANSFORMER INTELLIGENCE
+</div>
+
+<h1>
+Predict Failures.<br>
+<span>Prevent Outages.</span>
+</h1>
+
+<p>
+Meet VOLTNOVA — an intelligent predictive maintenance
+platform designed to identify transformer failure risks
+before they become major power disruptions.
+</p>
+
+<div class="hero-buttons">
+<a href="dashboard.html" class="btn btn-primary">
+Explore Dashboard →
+</a>
+
+<a href="#about" class="btn btn-secondary">
+Discover VOLTNOVA
+</a>
+</div>
+
+<div class="hero-note">
+<span>✓</span> AI-based risk assessment
+<span>✓</span> 90-day prediction horizon
+</div>
+</div>
+
+<div class="hero-visual">
+<div class="visual-glow"></div>
+
+<div class="transformer-card">
+<div class="card-top">
+<span>TRANSFORMER INTELLIGENCE</span>
+<span class="live-indicator">● DEMO</span>
+</div>
+
+<div class="transformer-icon">⚡</div>
+
+<h2>SMART GRID</h2>
+<p>Predictive Maintenance System</p>
+
+<div class="visual-line"></div>
+
+<div class="visual-stats">
+<div>
+<strong>90 Days</strong>
+<small>Prediction Horizon</small>
+</div>
+<div>
+<strong>AI</strong>
+<small>Risk Analysis</small>
+</div>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+
+<!-- PROJECT HIGHLIGHTS -->
+<section class="highlights">
+<div class="container highlight-grid">
+
+<div class="highlight-item">
+<span class="highlight-icon">📊</span>
+<div>
+<h3>Risk Ranking</h3>
+<p>Prioritize transformers</p>
+</div>
+</div>
+
+<div class="highlight-item">
+<span class="highlight-icon">🤖</span>
+<div>
+<h3>AI Prediction</h3>
+<p>Identify possible failures</p>
+</div>
+</div>
+
+<div class="highlight-item">
+<span class="highlight-icon">🔍</span>
+<div>
+<h3>Explainable AI</h3>
+<p>Understand risk factors</p>
+</div>
+</div>
+
+<div class="highlight-item">
+<span class="highlight-icon">🛠️</span>
+<div>
+<h3>Smart Inspection</h3>
+<p>Support maintenance teams</p>
+</div>
+</div>
+
+</div>
+</section>
+
+
+<!-- ABOUT SECTION -->
+<section class="section about" id="about">
+<div class="container about-grid">
+
+<div class="about-visual">
+<div class="about-circle">
+<span>⚡</span>
+</div>
+<div class="about-caption">
+<strong>Smarter Energy Infrastructure</strong>
+<p>From reactive maintenance to predictive intelligence</p>
+</div>
+</div>
+
+<div class="about-text">
+<span class="section-label">ABOUT THE PROJECT</span>
+
+<h2>
+Making Power Distribution
+<span>Smarter and Safer.</span>
+</h2>
+
+<p>
+Distribution transformers are essential components
+of the electrical power network. Unexpected failures
+can interrupt electricity supply and affect many consumers.
+</p>
+
+<p>
+VOLTNOVA aims to use historical maintenance records,
+transformer information and AI-based analysis to estimate
+future failure risk and help teams prioritize inspections.
+</p>
+
+<div class="about-points">
+<p>✓ Early identification of high-risk transformers</p>
+<p>✓ Prioritization based on risk and consumer impact</p>
+<p>✓ Understandable risk factors</p>
+<p>✓ Actionable maintenance recommendations</p>
+</div>
+</div>
+
+</div>
+</section>
+
+
+<!-- FEATURES SECTION -->
+<section class="section features" id="features">
+<div class="container">
+
+<div class="section-heading">
+<span class="section-label">OUR CAPABILITIES</span>
+<h2>Intelligence That Powers Decisions</h2>
+<p>
+A data-driven approach to transformer maintenance
+and electricity distribution reliability.
+</p>
+</div>
+
+<div class="feature-grid">
+
+<article class="feature-card">
+<div class="feature-icon">📈</div>
+<h3>90-Day Risk Prediction</h3>
+<p>
+Estimate the possibility of transformer failure
+within the next 90 days using historical data.
+</p>
+</article>
+
+<article class="feature-card">
+<div class="feature-icon">🎯</div>
+<h3>Priority Ranking</h3>
+<p>
+Organize transformers by predicted risk and
+potential consumer impact.
+</p>
+</article>
+
+<article class="feature-card">
+<div class="feature-icon">🧠</div>
+<h3>Explainable AI</h3>
+<p>
+Highlight important factors contributing to
+a transformer's predicted risk.
+</p>
+</article>
+
+<article class="feature-card">
+<div class="feature-icon">🔧</div>
+<h3>Inspection Guidance</h3>
+<p>
+Provide suggested inspection checks to support
+field maintenance teams.
+</p>
+</article>
+
+<article class="feature-card">
+<div class="feature-icon">📂</div>
+<h3>Data Management</h3>
+<p>
+Support transformer data upload and validation
+for analysis.
+</p>
+</article>
+
+<article class="feature-card">
+<div class="feature-icon">🌐</div>
+<h3>Smart Dashboard</h3>
+<p>
+Present transformer risk information through
+a simple and interactive interface.
+</p>
+</article>
+
+</div>
+</div>
+</section>
+
+
+<!-- WORKFLOW SECTION -->
+<section class="section workflow" id="workflow">
+<div class="container">
+
+<div class="section-heading">
+<span class="section-label">OUR PROCESS</span>
+<h2>How VOLTNOVA Works</h2>
+<p>Turning transformer data into useful maintenance insights.</p>
+</div>
+
+<div class="workflow-grid">
+
+<div class="workflow-card">
+<span class="step-number">01</span>
+<div class="workflow-icon">📁</div>
+<h3>Data Collection</h3>
+<p>
+Collect historical transformer records,
+maintenance details and fault information.
+</p>
+</div>
+
+<div class="workflow-card">
+<span class="step-number">02</span>
+<div class="workflow-icon">⚙️</div>
+<h3>Data Analysis</h3>
+<p>
+Validate and process available information
+to prepare it for predictive modelling.
+</p>
+</div>
+
+<div class="workflow-card">
+<span class="step-number">03</span>
+<div class="workflow-icon">🤖</div>
+<h3>AI Risk Prediction</h3>
+<p>
+Estimate transformer failure risk over
+the upcoming 90-day period.
+</p>
+</div>
+
+<div class="workflow-card">
+<span class="step-number">04</span>
+<div class="workflow-icon">🛠️</div>
+<h3>Maintenance Action</h3>
+<p>
+Rank priorities and provide inspection
+recommendations for field teams.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- DASHBOARD CALL TO ACTION -->
+<section class="dashboard-cta">
+<div class="container cta-content">
+<div>
+<span class="section-label">EXPLORE THE PLATFORM</span>
+<h2>See Transformer Intelligence in Action.</h2>
+<p>
+Explore the VOLTNOVA demo dashboard to view
+transformer risk rankings and maintenance insights.
+</p>
+</div>
+
+<a href="dashboard.html" class="btn btn-light">
+Open Dashboard →
+</a>
+</div>
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+<div class="container footer-content">
+
+<div>
+<a href="index.html" class="logo footer-logo">
+<span class="logo-icon">⚡</span>
+VOLT<span>NOVA</span>
+</a>
+
+<p>
+AI-powered predictive maintenance for
+smarter and more reliable power distribution.
+</p>
+</div>
+
+<div class="footer-links">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#features">Features</a>
+<a href="dashboard.html">Dashboard</a>
+</div>
+
+</div>
+
+<div class="container footer-bottom">
+<p>© <span id="currentYear">2026</span> VOLTNOVA Project. All rights reserved.</p>
+<p>Built for smarter energy infrastructure ⚡</p>
+</div>
+</footer>
+
+
+<!-- JAVASCRIPT -->
+<script src="js/script.js"></script>
+
+<script>
+// Automatically update footer year
+document.getElementById("currentYear").textContent =
+new Date().getFullYear();
+
+// Mobile navigation
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function () {
+const isOpen = navLinks.classList.toggle("active");
+menuToggle.setAttribute("aria-expanded", isOpen);
+});
+
+// Close mobile menu after selecting a link
+navLinks.querySelectorAll("a").forEach(function (link) {
+link.addEventListener("click", function () {
+navLinks.classList.remove("active");
+menuToggle.setAttribute("aria-expanded", "false");
+});
+});
+</script>
+
+</body>
+</html>
